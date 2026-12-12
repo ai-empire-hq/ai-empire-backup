@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy - AI EMPIRE Backup</title>
+<style>
+  body { margin: 0; background: #ffffff; color: #1f2328; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 4rem 1.5rem 2rem; }
+  h1 { font-size: 1.75rem; margin: 0 0 0.5rem; letter-spacing: -0.01em; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+  .updated { color: #59636e; font-size: 0.9rem; margin: 0 0 2rem; }
+  p, li { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.5rem; }
+  a { color: #0969da; }
+  footer { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem 4rem; font-size: 0.9rem; color: #59636e; }
+  footer a { color: #0969da; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="updated">Last updated: 12 December 2026</p>
+
+  <p>This policy covers AI EMPIRE Backup, a personal backup and sync tool that copies Google Drive files with rclone. It describes exactly what the tool does with Google account data, and nothing beyond it.</p>
+
+  <h2>What the application accesses</h2>
+  <ul>
+    <li>The Google Drive files of the account that authorizes it, and that account's email address.</li>
+    <li>Access is used only to read and write that same account's own files, and the email address is used only to identify which account is authorized.</li>
+    <li>It does not access files in any other Google account, and it does not request access to anyone else's data.</li>
+  </ul>
+
+  <h2>Where the data is stored</h2>
+  <ul>
+    <li>On the computer that runs the backup. Copied files are written to local storage on that machine.</li>
+    <li>The OAuth credentials that let the tool reach Google Drive are stored in a configuration directory on that same machine.</li>
+    <li>There is no server and no database. No copy of the files or the credentials is held anywhere else, and the only network connection the tool makes is between that machine and Google's own API.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <p>Nothing the tool accesses is shared, sold, rented, or transferred to any third party. It is not used for any purpose other than the backup and sync described above.</p>
+
+  <h2>Analytics, tracking and advertising</h2>
+  <p>The application contains no analytics, no tracking and no advertising. These pages contain no analytics, tracking or advertising scripts, and no cookies are set by them. The pages are hosted by GitHub Pages, which may keep standard server logs as part of hosting, as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+  <h2>Revoking access</h2>
+  <p>Access can be revoked at any time from the Google account's third-party access settings: open <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (or Google Account, then Security, then third-party apps and services), find this application and remove its access. Revoking access stops the tool from reaching Google Drive. It does not delete files that were already copied to local storage.</p>
+
+  <h2>Deleting local data</h2>
+  <p>Delete the local configuration directory used by the backup on the machine that runs it. That removes the stored OAuth credentials. Delete the local copy folder to remove the copied files. No copy of either is kept anywhere else.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>This policy may be updated. The date of the current version is shown at the top of this page.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: open an issue in the <a href="https://github.com/ai-empire-hq/ai-empire-backup/issues">repository issue tracker</a>, or use the <a href="https://github.com/ai-empire-hq">organization page</a>.</p>
+</main>
+<footer>
+  <p><a href="index.html">Back to the AI EMPIRE Backup page</a></p>
+</footer>
+</body>
+</html>
